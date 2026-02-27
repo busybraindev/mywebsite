@@ -1,0 +1,34 @@
+footer{
+ 
+    background-color: black;
+    width: 100%;
+    padding: .5em;
+    
+}
+.line{
+    width: 30%;
+}
+.hr{
+    margin-bottom: .5em;
+    width: 100%;
+}
+.ic{
+    margin-right: 1em;
+}
+.cr p{
+    text-align: center;
+    color: #fff;
+    margin-bottom: .5em;
+}
+@media screen and(max-width:1024px) {
+    .line{
+        width: 40%;
+    }
+    
+}
+@media screen and(max-width:568px) {
+    .hr{
+       display: none;
+    }
+    
+}

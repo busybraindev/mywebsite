@@ -1,0 +1,37 @@
+.fm{
+    max-width: 990px;
+    margin:  2em auto;
+    margin-bottom: 300px;
+    
+}
+input{
+    width: 100%;
+    padding: .7em;
+    margin-bottom: 1em;
+    border: .3em double var(--mainColor);
+    outline: none;
+    font-size: 1.1rem;
+}
+label{
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+.bn{
+    margin-left: 400px;
+}
+@media screen and (max-width:768px) {
+.fm{
+width: 70%;
+margin: 1em auto;
+}
+input{
+    width: 100%;
+    padding: .3em;
+    border: .3em solid var(--mainColor);
+   
+}
+.bn{
+    margin-left: 50px;
+}
+    
+}

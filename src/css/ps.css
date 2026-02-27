@@ -1,0 +1,18 @@
+.pl{
+    max-width: 990px;
+    margin: 2em auto;
+    margin-bottom: 200px;
+}
+li{
+    font-size: 1.2rem;
+    margin: .2em 0;
+    font-family: "Poppins", sans-serif;
+}
+@media screen and (max-width:768px) {
+    .pl{
+        width: 70%;
+        margin-bottom: 300px;
+        /* margin: 2em auto; */
+    }
+    
+}
