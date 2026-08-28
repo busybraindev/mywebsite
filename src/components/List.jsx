@@ -4,6 +4,7 @@ import { NavLink } from "react-router-dom";
 import "../css/Ls.css";
 const List = () => {
   const [ac, sac] = useState("Home");
+  const [cl, scl] = useState(false);
   return (
     <>
       <header>
@@ -12,7 +13,7 @@ const List = () => {
             <img src={logo} className="lg"></img>
           </div>
           <nav>
-            <div className="lt">
+            <div className={cl ? "mn" : "lt"} onClick={() => scl(false)}>
               <NavLink
                 to="/"
                 className={`lm ${ac === "Home" ? "ac" : ""}`}
@@ -57,6 +58,9 @@ const List = () => {
             <i className="fas fa-search im"></i>
             <i className="fas fa-user im"></i>
             <i className="fas fa-phone im"></i>
+          </div>
+          <div className="tb" onClick={() => scl(!cl)}>
+            X
           </div>
         </div>
       </header>

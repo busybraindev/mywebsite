@@ -24,7 +24,7 @@ const Contact = () => {
             <label htmlFor="mobile">Mobile</label>
             <input type="text" placeholder="Enter your mobile" />
           </div>
-          <div className="btnb bn">
+          <div className="btnb">
             <div className="btn">
               <NavLink to="/" className="rm">
                 Submit Details

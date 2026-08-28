@@ -1,13 +1,15 @@
 .sv{
     width: 100%;
-    margin-top: 1em 0;
+    margin-top: 20px;
     display: flex;
     justify-content: space-around;
-    margin-bottom: 100px;
+    /* margin-bottom: 100px; */
 
 }
 .mt{
     margin-top: 80px;
+    min-height: 100vh;
+    overflow: hidden;
 }
 h1{
     text-align: center;
@@ -22,9 +24,6 @@ h1{
     width: 280px;
     height: 280px;
     object-fit: contain;
-}
-.btnb .bh{
-   margin-left:  100px;
 }
 
 @media screen and (max-width: 990px) {
@@ -55,11 +54,8 @@ h1{
     width: 70%;
     margin: 1em;
 }
-.mt{
-    margin-top: 300px;
-}
-.btn{
-    margin-left: 70px;
-    background-color: red;
-}
+/* .mt{
+    height: auto;
+} */
+
 }

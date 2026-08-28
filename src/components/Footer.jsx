@@ -5,7 +5,7 @@ const Footer = () => {
   return (
     <>
       <footer>
-        <div className="cf">
+        <div className="cf fl">
           <div className="ic">
             <i className="fab fa-twitter im"></i>
             <i className="fab fa-facebook im"></i>

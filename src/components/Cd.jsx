@@ -9,7 +9,7 @@ const Cd = ({ title, img, desc, btn }) => {
         <h2>{title}</h2>
         <img src={img} alt="" className="img1" />
         <p>{desc}</p>
-        <div className="btnb bh">
+        <div className="btnb">
           <div className="btn">
             <NavLink to="/about" className="rm">
               {btn}

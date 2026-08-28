@@ -6,6 +6,7 @@ header{
     width: 100%;
     position: fixed;
     top: 0;
+    z-index: 10;
 }
 .cf{
     width: 100%;
@@ -14,6 +15,9 @@ header{
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
+.tb{
+    display: none;
 }
 .ic{
   
@@ -53,12 +57,34 @@ header{
 
 }
 @media screen and (max-width:768px){
+    .tb{
+        display: block;
+        font-size: 20px;
+        color: white;
+    }
+    .cf{
+        width: 300px;
+    }
+    .lt{
+        display: none;
+    }
+    .mn{
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        z-index: -1;
+        background-color: #8B008B;
+    }
    html{
     font-size: 13px;
    }
-   .cf{
-    flex-direction: column;
-   }
+  
    .lg{
     width: 150px;
    }
@@ -80,7 +106,7 @@ header{
        
        }
        .lg{
-        width: 50px;
+        width: 30px;
        }
        
  }

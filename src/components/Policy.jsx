@@ -4,7 +4,7 @@ import "../css/ps.css";
 const Policy = () => {
   return (
     <>
-      <div className="mt">
+      <div className="mf">
         <h1>Privacy Policy </h1>
         <div className="pl">
           <ol>

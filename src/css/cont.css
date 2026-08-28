@@ -2,6 +2,7 @@
     max-width: 990px;
     margin:  2em auto;
     margin-bottom: 300px;
+    height: 100vh;
     
 }
 input{
@@ -16,9 +17,7 @@ label{
     font-size: 1.1rem;
     font-weight: bold;
 }
-.bn{
-    margin-left: 400px;
-}
+
 @media screen and (max-width:768px) {
 .fm{
 width: 70%;
@@ -30,8 +29,5 @@ input{
     border: .3em solid var(--mainColor);
    
 }
-.bn{
-    margin-left: 50px;
-}
-    
+ 
 }

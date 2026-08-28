@@ -3,10 +3,12 @@ footer{
     background-color: black;
     width: 100%;
     padding: .5em;
-    
+    /* position: absolute;
+    bottom: 0; */
 }
 .line{
     width: 30%;
+  
 }
 .hr{
     margin-bottom: .5em;
@@ -20,15 +22,25 @@ footer{
     color: #fff;
     margin-bottom: .5em;
 }
-@media screen and(max-width:1024px) {
+
+@media screen and (max-width:1024px) {
     .line{
         width: 40%;
     }
     
 }
-@media screen and(max-width:568px) {
-    .hr{
+@media screen and (max-width:568px) {
+   
+    .line{
        display: none;
+       
     }
+   .fl{
+    display: flex;
+    flex-direction: column;
+   }
+   .cr{
+    font-size: 14px;
+   }
     
 }
